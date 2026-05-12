@@ -1,4 +1,4 @@
-# ScreenConnect Patcher v4
+# ScreenConnect Patcher v3.7
 
 > **⚠️ FOR EDUCATIONAL PURPOSES ONLY**  
 > Use at your own risk. The author is not responsible for misuse or damage.
@@ -14,7 +14,7 @@ A tool for studying software licensing mechanisms and patching techniques on Scr
 ## Quick Usage
 1. **Backup** your ScreenConnect installation
 2. **Stop** the ScreenConnect service
-3. **Run as Administrator** `ScreenConnect.Patcher.v4.exe`
+3. **Run as Administrator** `ScreenConnect.Patcher.v3.7.msi`
 4. **Restart** the service
 
 ## Commands
